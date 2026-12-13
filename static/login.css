@@ -1,0 +1,8 @@
+#loginbox {
+    height: 80vh; 
+    background-color: black;
+    aspect-ratio: 2/3;
+    margin: 0 auto;
+    display:grid;
+    grid-template-columns: 1fr; /* Forces 1 single column stacked straight down */
+}

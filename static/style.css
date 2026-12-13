@@ -1,0 +1,25 @@
+@import url("login.css");
+
+.title {
+    color: blueviolet;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.secondary_text {
+    color:aqua;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.input_box {
+    background-color: white;
+    color:lightgrey;
+    margin: 0 auto;
+    width:80%;
+    height:40%;
+}
+
+.center {
+    background-color: blue;
+}
